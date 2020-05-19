@@ -45,4 +45,4 @@ chore: (updating grunt tasks etc; no production code change)
 ## Project References
 
 - [배포 업데이트 로그]
-- [API document]
+- [API document](https://documenter.getpostman.com/view/10828534/Szt5equ5?version=latest)

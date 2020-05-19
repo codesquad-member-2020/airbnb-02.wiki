@@ -1,18 +1,18 @@
 ## 팀원
 
-* [제이슨](jason) 
-* [하이디](heidi)
+* [제이슨][jason]
+* [하이디][heidi]
 
 ## Task 단위 개발
 
-> [스프레드시트 링크](spreadsheet)
+> [스프레드시트 링크][spreadsheet]
 
 * TASK 목록을 작성하고, 하나의 태스크 단위로 이슈를 생성한다.
 * 이슈 특성에 따라 의존성이 높은 구현사항일 경우 페어로 진행하고, 나머지는 각자 담당자를 정해서 진행한다.
 
 ## 스타일 가이드
 
-* [StyleShare 스타일 가이드](swift-style-guide)를 따른다.
+* [StyleShare 스타일 가이드][swift-style-guide]를 따른다.
 
 ## 기타 규칙
 

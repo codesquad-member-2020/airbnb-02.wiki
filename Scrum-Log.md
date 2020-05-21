@@ -1,6 +1,40 @@
 # 일일 스크럼 기록
 
 
+<details markdown="1">
+<summary>20.05.21 일일 스크럼</summary>
+
+### Common
+
+- 기획서 3~5 page 데이터 요청양식 논의
+
+### iOS
+
+#### 한 일
+
+- Jason : superhost label custom 제작, search bar 그림자 custom 제작
+- Heidi : filtering button custom 제작, 기존 custom story board로 변경
+
+#### 할 일
+
+- Jason : 사진 넘기기 구현
+- Heidi : story board 사용하여 custom button 구현
+
+-----
+
+### BE
+
+#### 한 일
+
+- 프로젝트 개발환경 설정 (Spring Data JPA - Hibernate)
+- 숙소정보 Mock 데이터 DB 입력
+
+#### 할 일
+
+- JPA 사용하여 DB 데이터 출력
+
+</details>
+
 
 <details markdown="1">
 <summary>20.05.20 일일 스크럼</summary>

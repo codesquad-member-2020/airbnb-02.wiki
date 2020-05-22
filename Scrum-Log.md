@@ -1,6 +1,50 @@
 # 일일 스크럼 기록
 
 
+
+<details markdown="1">
+<summary>20.05.22 일일 스크럼</summary>
+
+
+### Common
+
+- 다음주에는 OAuth부터 진행하기.
+
+### iOS
+
+#### 한 일
+
+- Jason
+  - Search bar 제작
+  - PR 작성 및 review -> 코드 컨벤션에 따라 리팩토링 후 재 PR
+  - label 제작
+- Heidi
+  - 날짜, 인원, 가격 버튼 제작
+  - PR review 후 merge
+
+#### 할 일
+
+- Jason
+  - 이미지 페이징, 네트워크 연동
+- Heidi
+  - 제작한 버튼 화면전환 연결
+
+-----
+
+### BE
+
+#### 한 일
+
+- Spring Data JPA - MySQL schema 연결
+- DTO 작성
+
+#### 할 일
+
+- DTO 작성
+- AWS 환경설정 및 배포
+
+</details>
+
 <details markdown="1">
 <summary>20.05.21 일일 스크럼</summary>
 

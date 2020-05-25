@@ -8,6 +8,49 @@
 
 ### Common
 
+- OAuth 협의
+
+### iOS
+
+#### 한 일
+
+- Jason
+  - 페이징 뷰 구현
+  - 맵 버튼 구현
+  - 리팩토링
+- Heidi
+  - 스토리보드에 커스텀 뷰들 올리고 레이아웃
+  - PR review
+
+#### 할 일
+
+- Jason
+  - 메인화면 네트워킹
+- Heidi
+  - 필터 버튼 터치 시 화면 띄우기
+
+-----
+
+### BE
+
+#### 한 일
+
+- 배포
+- Flyway를 활용한 DB 스키마 버전관리
+
+#### 할 일
+
+- OAuth 협의 및 진행
+
+</details>
+
+
+<details markdown="1">
+<summary>20.05.22 일일 스크럼</summary>
+
+
+### Common
+
 - 다음주에는 OAuth부터 진행하기.
 
 ### iOS

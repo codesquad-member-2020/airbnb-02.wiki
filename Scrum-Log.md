@@ -3,7 +3,7 @@
 
 
 <details markdown="1">
-<summary>2020.05.26 일일 스크럼</summary>
+<summary>20.05.26 일일 스크럼</summary>
 
 
 ### Common

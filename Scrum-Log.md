@@ -3,7 +3,7 @@
 
 
 <details markdown="1">
-<summary>20.05.22 일일 스크럼</summary>
+<summary>20.05.25 일일 스크럼</summary>
 
 
 ### Common

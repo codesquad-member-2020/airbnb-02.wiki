@@ -3,6 +3,52 @@
 
 
 <details markdown="1">
+<summary>20.05.29 일일 스크럼</summary>
+
+
+### iOS
+
+#### 한 일
+
+- Jason
+    - PR 날리고 머지
+    - 이미지 유스케이스
+- Heidi
+    - JK 피드백 반영
+    - 커스텀 셀 스토리보드로 구성
+
+#### 할 일
+
+- Common
+    - 페어로 셀에 데이터 넣기 예정
+- Jason
+    - 캐시 객체 만들 예정
+
+---
+
+### BE
+
+#### 한 일
+
+- Common
+    - 기능 분업했던 것 PR 날려서 리뷰하고 협의
+- Henry
+    - 예약 취소 추가함
+- Sigrid
+    - GitHub Action을 이용한 배포 시도
+
+#### 할 일
+
+- Common
+    - 각자 작업한 내용 병합 예정
+- Sigrid
+    - 배포 요구사항인 GitHub Action을 이용하여 배포 예정
+
+
+</details>
+
+
+<details markdown="1">
 <summary>20.05.28 일일 스크럼</summary>
 
 

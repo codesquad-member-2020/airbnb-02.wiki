@@ -3,6 +3,42 @@
 
 
 <details markdown="1">
+<summary>2020.06.01 일일 스크럼</summary>
+
+
+### iOS
+
+#### 한 일
+
+- Jason 주말 동안
+    - 이미지 업데이트
+    - OAuth
+
+#### 할 일
+
+- Jason
+    - OAuth
+    - 가격
+- Heidi
+    - 테스트코드 개선
+
+---
+
+### BE
+
+#### 한 일
+
+- 자동배포 완료
+
+#### 할 일
+
+- 상세페이지, 리뷰 리팩토링 반영
+
+
+</details>
+
+
+<details markdown="1">
 <summary>20.05.29 일일 스크럼</summary>
 
 

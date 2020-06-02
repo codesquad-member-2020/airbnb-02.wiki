@@ -3,7 +3,7 @@
 
 
 <details markdown="1">
-<summary>2020.06.02 일일 스크럼</summary>
+<summary>20.06.02 일일 스크럼</summary>
 
 
 ### iOS

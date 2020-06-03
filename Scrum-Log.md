@@ -3,6 +3,51 @@
 
 
 <details markdown="1">
+<summary>20.06.03 일일 스크럼</summary>
+
+
+### iOS
+
+#### 한 일
+
+- Jason
+    - OAuth 완료
+- Heidi
+    - 제이슨과 서로 PR 리뷰하고 피드백 반영 후 머지
+    - 캘린더 구현 시작
+    - 테스트 관련 수업 동영상 시청
+
+#### 할 일
+
+- Jason
+    - 가격 화면
+- Heidi
+    - 캘린더 구현
+
+---
+
+### BE
+
+#### 한 일
+
+- 페어로 진행
+- 즐겨찾기 리스트 API 구현
+- JWT 토큰으로 사용자 정보가 오면 그에 맞는 즐겨찾기 보여주도록 구현
+- 브라이언 피드백 적용
+
+#### 할 일
+
+- Henry
+    - GitHub Action을 이용한 배포
+    - JPA, 자료구조 등 공부 예정
+- Sigrid
+    - 엘라스틱 서치를 공부하고 구현해보려고 함
+
+
+</details>
+
+
+<details markdown="1">
 <summary>20.06.02 일일 스크럼</summary>
 
 

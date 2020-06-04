@@ -3,6 +3,52 @@
 
 
 <details markdown="1">
+<summary>20.06.04 일일 스크럼</summary>
+
+
+### iOS
+
+#### 한 일
+
+- Jason
+    - 가격
+    - 하이디가 한 구조에 맞춤
+- Heidi
+    - 달력 월별 페이징까지 완료
+    - 필터 버튼 눌렀을 때 특정 뷰 컨트롤러 띄우는 구조 구현
+
+#### 할 일
+
+- Jason
+    - 가격 그래프 그리기
+- Heidi
+    - 달력에 월, 일 데이터 넣기
+
+---
+
+### BE
+
+#### 한 일
+
+- Henry
+    - JPA 공부
+    - GitHub Action 공부
+    - 엘라스틱 서치 공부
+- Sigrid
+    - 엘라스틱 서치 시도하다 안하기로 결정
+
+#### 할 일
+
+- Henry
+    - iOS와 맞춰서 최적화
+- Sigrid
+    - MySQL을 이용해서 가까운 장소 검색기능 구현 
+
+
+</details>
+
+
+<details markdown="1">
 <summary>20.06.03 일일 스크럼</summary>
 
 
